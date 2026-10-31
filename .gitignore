@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.npmrc
+
+# Base de conocimiento interna: NUNCA se versiona ni se publica (ver CHANGELOG 1.2.0-alpha.3)
+data/knowledge.json
